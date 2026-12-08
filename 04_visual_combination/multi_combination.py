@@ -142,7 +142,7 @@ def main():
     # chimera
 
     # define image name
-    image_name = "chimera_base"
+    image_name = "chimera_pictcl_5"
     
     prompt_path = f"{cfg.PROMPT_DIR}/{image_name}.txt"
     image_path = f"{cfg.IMAGE_DIR}/{image_name}.jpeg"
@@ -151,7 +151,8 @@ def main():
     info = {}
 
     info["starting_concepts"] = "a lion, a goat and a dragon"
-    info["features"] = ["has tail", "has mane", "has horns", "has beards", "fire breathing", "fly", "aggressive"]
+    if cfg.USE_TCL:
+        info["features"] = ["has tail", "has mane", "has horns", "has beards", "fire breathing", "fly", "aggressive"]
 
     # read or generate the prompt
     prompt = read_or_generate(prompt_path, multi_t2i_prompt, info, save_textual_data)

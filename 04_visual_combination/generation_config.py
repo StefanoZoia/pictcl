@@ -37,4 +37,4 @@ WIDTH = 1024
 HEIGHT = 1024
 SEED = 42   # only used by pollinations to generate reproducible images
 T2I_API = TEXT_API  # APIs to use: 'Pollinations' or 'OpenAI'
-T2I_MODEL = 'gpt-image-1'
+T2I_MODEL = 'gpt-image-2.5-flare-2026-09-08'#'gpt-image-1'
